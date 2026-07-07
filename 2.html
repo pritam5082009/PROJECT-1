@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>OPTIONS</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#dfefff,#f8fbff,#d7e9ff);
+    background-size:300% 300%;
+    animation:bgMove 10s ease infinite;
+    position:relative;
+}
+
+/* Animated Background */
+@keyframes bgMove{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* Floating Circle 1 */
+body::before{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    background:rgba(59,130,246,.15);
+    border-radius:50%;
+    top:-180px;
+    left:-180px;
+    animation:float1 8s ease-in-out infinite alternate;
+}
+
+/* Floating Circle 2 */
+body::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:rgba(147,197,253,.18);
+    border-radius:50%;
+    bottom:-150px;
+    right:-150px;
+    animation:float2 8s ease-in-out infinite alternate;
+}
+
+@keyframes float1{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(40px);
+    }
+}
+
+@keyframes float2{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-40px);
+    }
+}
+
+/* Main Container */
+
+.A{
+    width:700px;
+    text-align:center;
+    position:relative;
+    z-index:2;
+}
+
+/* Heading */
+
+.B h1{
+    color:#0f4c81;
+    font-size:48px;
+    margin-bottom:45px;
+    letter-spacing:2px;
+    animation:fadeDown 1s;
+}
+
+/* Option Boxes */
+
+.C,.D{
+    background:white;
+    padding:22px;
+    margin:25px 0;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.C:hover,.D:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 28px rgba(59,130,246,.35);
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+}
+
+/* Text */
+
+h2{
+    color:#1d4ed8;
+    font-size:30px;
+}
+
+/* Animations */
+
+.C{
+    animation:slideLeft 1s;
+}
+
+.D{
+    animation:slideRight 1.2s;
+}
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="A">
+
+    <div class="B">
+        <h1><u>OPTIONS</u></h1>
+    </div>
+
+    <div class="C">
+        <a href="3.html">
+            <h2>🖥️ PARTS OF COMPUTER</h2>
+        </a>
+    </div>
+
+    <div class="D">
+        <a href="4.html">
+            <h2>💻 SUGGEST UNDER BUDGET COMPUTER SYSTEM</h2>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
